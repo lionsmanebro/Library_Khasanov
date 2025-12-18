@@ -1,0 +1,9 @@
+﻿<Application x:Class="LIbrary_Khasanov.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:LIbrary_Khasanov"
+             StartupUri="MainPage.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
